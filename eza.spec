@@ -1,6 +1,6 @@
 Name:           eza
 Version:        0.23.5
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Modern replacement for ls written in Rust
 
 License:        EUPL-1.2 license
@@ -112,5 +112,6 @@ install -Dpm0644 \
 %{_datadir}/fish/vendor_completions.d/eza.fish
 
 %changelog
-* Mon Jul 27 2026 Your Name <you@example.com> - 0.23.5-1
+* Sun Dec 13 2026 Danie de Jager <danie.dejager@gmail.com> - 0.23.5-2
+* Mon Jul 27 2026 Danie de Jager <danie.dejager@gmail.com> - 0.23.5-1
 - Initial package
