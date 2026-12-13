@@ -112,6 +112,6 @@ install -Dpm0644 \
 %{_datadir}/fish/vendor_completions.d/eza.fish
 
 %changelog
-* Sun Dec 13 2026 Danie de Jager <danie.dejager@gmail.com> - 0.23.5-2
+* Sun Dec 13 2026 Danie de Jager <danie.dejager@gmail.com> - 0.23.5-3
 * Mon Jul 27 2026 Danie de Jager <danie.dejager@gmail.com> - 0.23.5-1
 - Initial package
